@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# 
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interview_API", "Interview_API\Interview_API.csproj", "{072C7B6A-367A-4157-B412-20573914424F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interview_API_Tests", "Interview_API_Tests\Interview_API_Tests.csproj", "{184BB5E3-C3BE-49E6-9CA0-3162EEA48ABD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{072C7B6A-367A-4157-B412-20573914424F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{072C7B6A-367A-4157-B412-20573914424F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{072C7B6A-367A-4157-B412-20573914424F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{072C7B6A-367A-4157-B412-20573914424F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{184BB5E3-C3BE-49E6-9CA0-3162EEA48ABD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{184BB5E3-C3BE-49E6-9CA0-3162EEA48ABD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{184BB5E3-C3BE-49E6-9CA0-3162EEA48ABD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{184BB5E3-C3BE-49E6-9CA0-3162EEA48ABD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
